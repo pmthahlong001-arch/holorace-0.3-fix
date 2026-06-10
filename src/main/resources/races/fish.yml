@@ -1,0 +1,18 @@
+# =============================================
+#   Race: Tộc Cá - Dev For xVioCent_
+# =============================================
+
+id: fish
+name: "Tộc Cá"
+display-name: "&bTộc &3Cá"
+description:
+  - "&7Trên cạn: &fResistance I &7+ &cSlowness II"
+  - "&7Dưới nước: &bDolphin's Grace II"
+  - "&7+ &fStrength II + Speed II"
+
+icon:
+  material: COD
+
+# Logic xử lý trong FishRaceHandler.java
+# File này chỉ để hiển thị trong GUI và lưu tên/icon
+skills: []

@@ -1,0 +1,9 @@
+weights:
+  human:     35
+  fish:      25
+  demon:     15
+  giant:      8
+  beast:     20
+  celestial: 12
+  dragon:     8
+  ghost:     12
